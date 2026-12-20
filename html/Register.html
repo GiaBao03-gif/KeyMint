@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register </title>
+
+    <link rel="stylesheet" href="../Css/Register.css">
+</head>
+
+<body>
+
+<div class="nav-box">
+
+    <nav>
+        <div class="logo">
+            <h2>Key Mint</h2>
+        </div>
+
+        <ul class="menu">
+            <li><a href="Home.html">Trang chủ</a></li>
+            <li><a href="Product.html">Sản Phẩm</a></li>
+            <li><a href="Contact.html">Liên hệ</a></li>
+            <li><a href="Cart.html">Giỏ Hàng</a></li>
+            <li><a href="Register.html" class="active">Đăng Kí</a></li>
+            <li><a href="Login.html">Đăng Nhập </a></li>
+            <li><a href="Profile.html">Tài khoản</a></li>
+        </ul>
+        <div class="search-box">
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <button>
+                🔍
+            </button>
+        </div>
+</div>
+
+</nav>
+</div>
+
+
+    <div class="container">
+
+        <div class="left-side">
+            <h1>KEY MINT</h1>
+
+            <h2>
+                PHẦN MỀM<br>
+                BẢN QUYỀN
+            </h2>
+
+
+        </div>
+
+        <div class="right-side">
+
+            <div class="Tittle">Register</div>
+
+            <form id="Register-form">
+
+                <label for="fullname">Họ Và Tên</label>
+                <input type="text" id="fullname"
+                class="form-control" name="fullname"
+                placeholder="Nhập họ và tên" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" 
+                class="form-control" name="email"
+                placeholder="Nhập email" required>
+
+                <label for="password">Mật Khẩu</label>
+                <input type="password" id="password"
+                class="form-control" name="password"
+                placeholder="Nhập mật khẩu" required>
+
+                <label for="re-password">Xác Nhận Mật Khẩu</label>
+                <input type="password" id="re-password"
+                class="form-control" name="confirmpassword"
+                placeholder="Nhập lại mật khẩu" required>
+
+                <input type="submit" value="REGISTER">
+                <p class="login-link">
+                    Bạn Đã Có Tài Khoản?
+                    <a href="Login.html">Đăng nhập</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+    <script src="../js/Register.js">
+
+    </script>
+    <script src="../js/common.js"></script>
+</body>
+
+</html>

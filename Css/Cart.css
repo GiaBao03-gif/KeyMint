@@ -1,0 +1,540 @@
+.nav-box {
+    width: 100%;
+    margin: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-sizing: border-box;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: white;
+}
+
+.logo h2 {
+    margin: 0;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: normal;
+}
+
+.menu a.active {
+    color: red;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #0077cc;
+}
+
+.menu a:hover {
+    color: #0077cc;
+}
+
+body {
+    margin: 0;
+    background-color:seashell;
+}
+
+
+.cart-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+
+    /* 2 cột: nội dung giỏ hàng | tóm tắt đơn hàng. Hai cột bắt đầu cùng một hàng nên mép trên bằng nhau */
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 25px;
+    align-items: start;
+}
+
+
+.cart-container h1 {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 28px;
+}
+
+.cart-main {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+
+
+.cart-products {
+    width: 100%;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.select-all {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ddd;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.select-all input {
+    width: 18px;
+    height: 18px;
+}
+
+
+.cart-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid #ddd;
+}
+
+
+.cart-item:last-child {
+
+    border-bottom: none;
+}
+
+
+.cart-item input {
+
+    width: 18px;
+    height: 18px;
+}
+
+
+.cart-item img {
+
+    width: 100px;
+    height: 100px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    border: 1px solid #ddd;
+}
+
+
+.item-info {
+
+    flex: 1;
+}
+
+
+.item-info h3 {
+
+    margin: 0 0 8px 0;
+
+    font-size: 18px;
+}
+
+
+.item-info p {
+
+    margin: 0 0 10px 0;
+
+    color: #777;
+}
+
+
+.item-info strong {
+
+    color: #ee4d2d;
+
+    font-size: 18px;
+}
+
+
+.quantity {
+    display: flex;
+    align-items: center;
+
+    width: 150px;
+    height: 50px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.quantity button {
+    width: 40px;
+    height: 100%;
+
+    border: none;
+    background: white;
+
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.quantity input {
+    width: 60px;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    text-align: center;
+
+    font-size: 20px;
+}
+.quantity input::-webkit-outer-spin-button,
+.quantity input::-webkit-inner-spin-button {
+    -webkit-appearance: none;   
+    margin: 0;
+}
+
+.quantity input[type="number"] {
+    -moz-appearance: textfield; 
+    appearance: textfield;
+}
+
+
+.delete {
+
+    border: none;
+
+    background-color: white;
+
+    color: #999;
+
+    cursor: pointer;
+}
+
+
+.delete:hover {
+
+    color: red;
+}
+.item-total {
+    width: 120px;
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ee4d2d;
+    white-space: nowrap;
+}
+
+
+.cart-summary {
+    /* cuộn trang thì ô tóm tắt trượt theo, không còn position:absolute nên không đè lên footer */
+    position: sticky;
+    top: 100px;
+    width: 100%;
+    background-color: white;
+    padding: 25px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+
+.cart-summary h2 {
+
+    margin-top: 0;
+}
+
+
+.summary-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin: 20px 0;
+}
+
+
+.total {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 20px;
+}
+
+
+.total strong {
+
+    color: #ee4d2d;
+}
+
+
+.checkout {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background-color: #ee4d2d;
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+
+.checkout:hover {
+
+    background-color: #d84326;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+
+    margin-left: 20px;
+
+    flex: 1;
+    max-width: 400px;
+}
+
+.search-box input {
+    width: 100%;
+    height: 45px;
+
+    padding: 0 18px;
+
+    font-size: 16px;
+
+    border: 1px solid #ccc;
+    border-right: none;
+
+    border-radius: 25px 0 0 25px;
+
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #0071e3;
+}
+
+.search-box button {
+    width: 55px;
+    height: 45px;
+
+    border: none;
+
+    background-color: #0071e3;
+    color: white;
+
+    font-size: 18px;
+
+    border-radius: 0 25px 25px 0;
+
+    cursor: pointer;
+}
+.footer {
+    width: 100%;
+    margin: 0;
+    padding: 25px 0;
+
+    background-color: white;
+    border-top: 2px solid #168bd1;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer p {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+}
+
+/* ===== Footer luôn nằm cuối trang =====
+   body cao tối thiểu bằng màn hình, xếp theo cột;
+   footer có margin-top:auto nên bị đẩy xuống đáy khi nội dung ngắn */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer,
+.footer {
+    margin-top: auto;
+}
+
+/* ===== Địa chỉ & phương thức thanh toán ===== */
+.checkout-box {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.checkout-box h2 {
+    margin: 0 0 18px 0;
+    font-size: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.field label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.field input {
+    padding: 11px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: #4d8bea;
+    box-shadow: 0 0 0 3px rgba(77, 139, 234, 0.2);
+}
+
+.field.invalid input {
+    border-color: #e53935;
+}
+
+.pay-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pay-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pay-option:hover {
+    border-color: #9dbdf0;
+}
+
+.pay-option.selected {
+    border-color: #4d8bea;
+    background-color: #f1f6ff;
+}
+
+.pay-option input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.pay-icon {
+    font-size: 26px;
+}
+
+.pay-name {
+    display: block;
+    font-weight: bold;
+}
+
+.pay-desc {
+    display: block;
+    margin-top: 2px;
+    font-size: 13px;
+    color: #777;
+}
+
+.form-error {
+    margin: 14px 0 0 0;
+    color: #e53935;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 0;
+}
+
+.form-error:empty {
+    display: none;
+}
+
+.checkout:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Màn hình hẹp: xếp thành 1 cột */
+@media (max-width: 900px) {
+    .cart-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cart-summary {
+        position: static;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

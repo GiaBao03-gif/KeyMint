@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Mint</title>
+    <link rel="stylesheet" href="../Css/Home.css">
+</head>
+
+<body>
+    <div class="nav-box">
+        <nav>
+            <div class="logo">
+                <h2>Key Mint</h2>
+            </div>
+
+            <ul class="menu">
+                <li><a href="Home.html" class="active">Trang chủ</a></li>
+                <li><a href="Product.html">Sản phẩm</a></li>
+                <li><a href="Contact.html">Liên hệ</a></li>
+                <li><a href="Wishlist.html">Yêu thích</a></li>
+                <li><a href="Cart.html">Giỏ hàng</a></li>
+                <li><a href="Profile.html">Tài khoản</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                <button type="button">🔍</button>
+            </div>
+        </nav>
+    </div>
+
+    <section class="hero-banner">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12 text-center">
+                    <h1>
+                        Phần mềm tốt hơn.<br>
+                        Hiệu suất vượt trội.
+                    </h1>
+                    <p>
+                        Khám phá các phần mềm bản quyền với giá tốt nhất.
+                        <br>
+                        An toàn - Bảo mật - Hỗ trợ 24/7.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="product-title">
+        <h2>Sản phẩm nổi bật</h2>
+        <p>Khám phá những phần mềm được yêu thích nhất</p>
+    </div>
+    <!-- Sản phẩm được tạo bởi js/Home.js từ localStorage -->
+    <div class="product-container" id="featured"></div>
+
+    <div class="product-title">
+        <h2>Phần mềm bán chạy</h2>
+        <p>Khám phá những phần mềm được người dùng mua nhiều nhất</p>
+    </div>
+    <div class="product-container" id="bestseller"></div>
+
+    <footer class="footer">
+        <p>© 2026 Key Mint. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/Home.js"></script>
+</body>
+
+</html>

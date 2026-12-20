@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - Key Mint</title>
+    <link rel="stylesheet" href="../Css/Cart.css">
+</head>
+
+<body>
+    <div class="nav-box">
+        <nav>
+            <div class="logo">
+                <h2>Key Mint</h2>
+            </div>
+
+            <ul class="menu">
+                <li><a href="Home.html">Trang chủ</a></li>
+                <li><a href="Product.html">Sản phẩm</a></li>
+                <li><a href="Contact.html">Liên hệ</a></li>
+                <li><a href="Wishlist.html">Yêu thích</a></li>
+                <li><a href="Cart.html" class="active">Giỏ hàng</a></li>
+                <li><a href="Profile.html">Tài khoản</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                <button type="button">🔍</button>
+            </div>
+        </nav>
+    </div>
+
+    <div class="cart-container">
+
+        <h1>Giỏ hàng</h1>
+
+        <div class="cart-main">
+
+            <!-- Danh sách sản phẩm được tạo bởi js/Cart.js từ localStorage -->
+            <div class="cart-products">
+                <label class="select-all">
+                    <input type="checkbox" id="selectAll"> Chọn tất cả
+                </label>
+                <div id="cartList"></div>
+            </div>
+
+            <section class="checkout-box" id="addressBox">
+                <h2>📍 Địa chỉ nhận hàng</h2>
+
+                <div class="form-row">
+                    <div class="field" data-field="name">
+                        <label for="recvName">Họ và tên</label>
+                        <input type="text" id="recvName" placeholder="Nguyễn Văn A" autocomplete="name">
+                    </div>
+                    <div class="field" data-field="phone">
+                        <label for="recvPhone">Số điện thoại</label>
+                        <input type="tel" id="recvPhone" placeholder="0123 456 789" autocomplete="tel">
+                    </div>
+                </div>
+
+                <div class="field" data-field="city">
+                    <label for="recvCity">Tỉnh / Thành phố</label>
+                    <input type="text" id="recvCity" placeholder="TP. Hồ Chí Minh" autocomplete="address-level1">
+                </div>
+
+                <div class="field" data-field="address">
+                    <label for="recvAddress">Địa chỉ cụ thể</label>
+                    <input type="text" id="recvAddress" placeholder="Số nhà, đường, phường/xã, quận/huyện" autocomplete="street-address">
+                </div>
+            </section>
+
+            <section class="checkout-box" id="paymentBox">
+                <h2>💳 Phương thức thanh toán</h2>
+
+                <div class="pay-list">
+                    <label class="pay-option">
+                        <input type="radio" name="payment" value="cod">
+                        <span class="pay-icon">💵</span>
+                        <span>
+                            <span class="pay-name">Thanh toán khi nhận hàng (COD)</span>
+                            <span class="pay-desc">Trả tiền mặt khi nhận được hàng</span>
+                        </span>
+                    </label>
+
+                    <label class="pay-option">
+                        <input type="radio" name="payment" value="bank">
+                        <span class="pay-icon">🏦</span>
+                        <span>
+                            <span class="pay-name">Chuyển khoản ngân hàng</span>
+                            <span class="pay-desc">Chuyển khoản qua Internet Banking hoặc quét mã QR</span>
+                        </span>
+                    </label>
+
+                    <label class="pay-option">
+                        <input type="radio" name="payment" value="momo">
+                        <span class="pay-icon">📱</span>
+                        <span>
+                            <span class="pay-name">Ví MoMo</span>
+                            <span class="pay-desc">Thanh toán nhanh bằng ví điện tử MoMo</span>
+                        </span>
+                    </label>
+
+                    <label class="pay-option">
+                        <input type="radio" name="payment" value="card">
+                        <span class="pay-icon">💳</span>
+                        <span>
+                            <span class="pay-name">Thẻ Visa / Mastercard</span>
+                            <span class="pay-desc">Thanh toán bằng thẻ tín dụng hoặc ghi nợ quốc tế</span>
+                        </span>
+                    </label>
+                </div>
+            </section>
+
+        </div>
+
+        <aside class="cart-summary">
+            <h2>Tóm tắt đơn hàng</h2>
+
+            <div class="summary-row">
+                <span>Sản phẩm đã chọn</span>
+                <span id="selectedCount">0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Tạm tính</span>
+                <span id="subtotal">0đ</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Giảm giá</span>
+                <span id="discount">0đ</span>
+            </div>
+
+            <hr>
+
+            <div class="total">
+                <span>Tổng cộng</span>
+                <strong id="grandTotal">0đ</strong>
+            </div>
+
+            <p class="form-error" id="checkoutError" role="alert"></p>
+
+            <button type="button" class="checkout" id="checkoutBtn">Thanh toán</button>
+        </aside>
+
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Key Mint. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/Cart.js"></script>
+</body>
+
+</html>
